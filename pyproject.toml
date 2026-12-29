@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eureka-discovery"
+version = "0.1.0"
+description = "Lightweight zero-dependency service discovery, heartbeat registry, and round-robin resolver."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+eureka-discovery = "eureka_discovery.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
